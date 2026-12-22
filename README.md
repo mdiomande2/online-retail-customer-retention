@@ -33,9 +33,9 @@ The average revenue per active customers is about £670 on average with a median
 In the January-June 2010 cohorts (six cohorts), which reached month 12 in January-June 2011 (before the autumn peak), five of the six cohorts rose between months 11 and 12, by an average of 2.8 percentage points (only the April cohort stayed flat). This suggests some customers buy on an annual cycle, but with only six cohorts it is suggestive, not conclusive.
 
 
-#Charts
+# Charts
 
-##Monthly total revenue and active customers
+## Monthly total revenue and active customers
 
 - 1_rev_active_customers.png: monthly revenue and active customers December 2009 - December 2011
 - 1_rev_active_customers_year_comp.png: monthly comparison of monthly revenue and active customers 2010 vs. 2011
@@ -48,18 +48,18 @@ Both charts show that revenue and customer counts move together, so revenue swin
 - 3_pct_returning.png: percentage of returning customers by month.
 Both charts show that returning customers make up the majority of sales.
 
-##Monthly cohort
+## Monthly cohort
 - 4_cohort_heatmap.png: Cohort retention heatmap. Each row is a cohort of customers grouped by first-purchase month. Each cell shows the percentage of that cohort that made a purchase exactly that many months after their first purchase month (the x-axis).
 
 
-#Data
+# Data
 
 Online Retail II, from the UCI Machine Learning Repository. It contains transactions from a UK-based online retailer from December 2009 to December 2011. Please see the dataset page for its license and citation terms.
 
 The data file is not included in this repo. To run the notebook, download the dataset, unzip it and place online_retail_II.xlsx in the same folder as the notebook.
 
 
-#Data preparation
+# Data preparation
 
 - Overlapping sheets. The workbook's two sheets both include December 1-9, 2010. I checked that the 22,523 rows in that period were identical across the sheets, then kept one copy.
 - Rows used for customer and revenue figures. I excluded rows with no customer ID, returns or cancellations (quantity of zero or below) and rows with a price of zero or below. Revenue is therefore gross sales from identified customers, before returns.
@@ -67,14 +67,14 @@ The data file is not included in this repo. To run the notebook, download the da
 - First month. December 2009 is excluded from the new vs. returning chart and the cohort analysis, because the data starts there and we can't tell new customers from existing ones.
 
 
-#Method notes
+# Notes
 
 - "New" and "returning" mean a customer's first purchase month in this dataset vs. any later month. A returning customer bought in an earlier month, not necessarily the previous one.
 - Retention in a given month means the customer made a purchase in that month. A customer who skips a month and comes back counts as active only in the months they bought.
 - Averages across cohorts give each monthly cohort equal weight, regardless of its size.
 
 
-#Limitations
+# Limitations
 - The data starts in December 2009, so customers in early 2010 cohorts may have bought before that. These cohorts may look more loyal than truly new customers would.
 - Later months have few cohorts behind them (month 22 rests on a single cohort), so I report retention only through month 12.
 - Seasonality is mixed into the cohort view. Some darker cells reflect busy calendar months, not cohort quality.
@@ -83,7 +83,7 @@ The data file is not included in this repo. To run the notebook, download the da
 - This is a descriptive analysis. It identifies patterns but doesn't establish what causes them.
 
 
-#How to run
+# How to run
 bash
 pip install -r requirements.txt
 jupyter notebook customer_retention_analysis.ipynb
