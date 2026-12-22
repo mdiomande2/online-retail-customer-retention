@@ -43,7 +43,7 @@ Both charts show that revenue and customer counts move together, so revenue swin
 
 - 2_rev_per_customer.png: average revenue per active customer. On average, active customers bring in £670 in revenue with a minimum of  £548 and a maximum of £774.
 
-##Monthly customer retention rate
+## Monthly customer retention rate
 - 3_retention.png: new vs. returning customers by month. 
 - 3_pct_returning.png: percentage of returning customers by month.
 Both charts show that returning customers make up the majority of sales.
