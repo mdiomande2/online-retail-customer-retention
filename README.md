@@ -84,6 +84,8 @@ The data file is not included in this repo. To run the notebook, download the da
 
 
 # How to run
-/* bash
+bash
+
 pip install -r requirements.txt
-jupyter notebook Analysis_customer_retention.ipynb */ 
+
+jupyter notebook Analysis_customer_retention.ipynb
