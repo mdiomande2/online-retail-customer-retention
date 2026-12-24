@@ -1,5 +1,4 @@
-# online-retail-customer-retention
-Cohort retention analysis of online retailer transactions using SQL and Python
+# Cohort retention analysis of online retailer transactions using SQL and Python
 
 Tools used: Python (pandas, matplotlib), SQL (DuckDB), Jupyter Notebook
 
