@@ -1,4 +1,4 @@
-# Cohort retention analysis of online retailer transactions using SQL and Python
+# Cohort retention analysis of online retailer transactions
 
 Tools used: Python (pandas, matplotlib), SQL (DuckDB), Jupyter Notebook
 
